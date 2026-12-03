@@ -2,6 +2,9 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/:path*", "destination": "https://www.satyasadhna.com/", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)\\.(jpg|jpeg|png|svg|webp|gif|ico)",
