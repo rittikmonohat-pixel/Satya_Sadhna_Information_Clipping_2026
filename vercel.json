@@ -3,6 +3,7 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
+    { "source": "/", "destination": "https://www.satyasadhna.com/", "permanent": true },
     { "source": "/:path*", "destination": "https://www.satyasadhna.com/", "permanent": true }
   ],
   "headers": [
